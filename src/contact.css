@@ -137,3 +137,29 @@
 .contact-form .contact-button:hover {
     background-color: var(--color-primary);
 }
+
+@media (max-width: 600px) {
+    .contact-page {
+        padding: 25px 10px;
+    }
+
+    .contact-page h1 {
+        font-size: 18px;
+        line-height: 1.5;
+    }
+
+    .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .contact-info h2 {
+        font-size: 20px;
+    }
+
+    .contact-form {
+        width: 90%;
+        margin-inline: auto;
+        padding: 12px;
+    }
+}

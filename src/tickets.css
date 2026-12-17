@@ -231,3 +231,24 @@
 .confirm-button:hover {
     background-color: var(--color-primary);
 }
+
+@media (max-width: 600px) {
+    .tickets-page {
+        padding: 20px 10px 30px;
+    }
+
+    .booking-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .booking-form,
+    .booking-summary {
+        padding: 12px;
+        min-width: 0;
+    }
+
+    .booking-form {
+        min-height: 300px;
+    }
+}

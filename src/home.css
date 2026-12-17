@@ -341,3 +341,106 @@ main {
 .navigation a[aria-current="page"] {
     color: var(--color-primary);
 }
+
+/* TAHVELARVUTI */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .header {
+        padding: 15px 20px;
+    }
+
+    .logo {
+        width: 160px;
+    }
+
+    .navigation {
+        gap: 20px;
+    }
+
+    .navigation a {
+        font-size: 10px;
+    }
+
+    .footer {
+        padding: 20px;
+    }
+}
+
+
+/* MOBIILTELEFON */
+
+@media (max-width: 768px) {
+
+    .header {
+        padding: 15px 20px;
+        min-height: 70px;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        width: 140px;
+    }
+
+    .menu-toggle {
+        display: block;
+        font-size: 28px;
+        cursor: pointer;
+    }
+
+    .navigation {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 20px;
+        padding: 25px 0;
+    }
+
+    .navigation.open {
+        display: flex;
+    }
+
+    .navigation a {
+        font-size: 12px;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        padding: 20px 10px;
+        gap: 12px;
+    }
+
+    .hero-content {
+        display: contents;
+    }
+
+    .hero-image {
+        grid-row: 4;
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: auto;
+        border-radius: 25px;
+    }
+
+    .hero .main-button {
+        justify-self: center;
+        width: 190px;
+    }
+}

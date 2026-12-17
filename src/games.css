@@ -104,3 +104,67 @@
 .games-page .game-card .game-button:hover {
     background-color: var(--color-primary);
 }
+
+
+/* TELEFONIVAADE */
+
+@media (max-width: 600px) {
+    .games-page {
+        padding: 25px 16px;
+    }
+
+    .games-page .games-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .games-page .game-card {
+        display: grid;
+        grid-template-columns: 32% minmax(0, 1fr);
+        padding: 8px;
+        gap: 8px;
+        border-radius: 6px;
+    }
+
+    .games-page .game-card img {
+        grid-column: 1;
+        grid-row: 1 / 4;
+        width: 100%;
+        height: 100%;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+    }
+
+    .games-page .game-card h3 {
+        grid-column: 2;
+        font-size: 14px;
+        line-height: 1.4;
+        margin: 0;
+    }
+
+    .games-page .game-card p {
+        grid-column: 2;
+        font-size: 14px;
+    }
+
+    .games-page .game-card .game-button {
+        grid-column: 2;
+        margin-top: 0;
+        min-height: 30px;
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .filter-buttons {
+        gap: 5px;
+    }
+
+    .filter-button {
+        font-size: 14px;
+        padding: 6px 2px;
+    }
+
+    .games-page .game-card[hidden] {
+        display: none;
+    }
+}

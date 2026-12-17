@@ -65,3 +65,11 @@ body {
     outline: 3px solid #19D9E8;
     outline-offset: 5px;
 }
+
+@media (max-width: 600px) {
+    .start-screen {
+        background-size: contain;
+        background-position: center;
+        background-color: #12092e;
+    }
+}

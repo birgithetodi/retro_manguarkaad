@@ -141,3 +141,25 @@
     outline: 3px solid var(--color-primary);
     outline-offset: 4px;
 }
+
+@media (max-width: 600px) {
+    .detail-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+    }
+
+    .detail-page {
+        padding: 20px 16px 30px;
+    }
+
+    .detail-image img {
+        width: 100%;
+        height: auto;
+        border-radius: 6px;
+        border: 1px solid #666666;
+    }
+
+    .detail-info {
+        min-width: 0;
+    }
+}
