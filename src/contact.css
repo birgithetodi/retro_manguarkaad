@@ -1,0 +1,139 @@
+.contact-page {
+    padding: 60px 20px;
+}
+
+.contact-page h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(20px, 2.5vw, 36px);
+    color: var(--color-primary);
+    margin-bottom: 12px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 45% 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.contact-info h2 {
+    font-family: var(--font-heading);
+    color: var(--color-secondary);
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.contact-form {
+    background-color: #343a40;
+    padding: 24px;
+    border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.contact-page > p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.contact-item {
+    margin-bottom: 22px;
+}
+
+.contact-item h3 {
+    font-family: var(--font-body);
+    font-size: 20px;
+    font-weight: 400;
+    color: #cccccc;
+    margin-bottom: 5px;
+}
+
+.contact-item p {
+    font-family: var(--font-body);
+    font-size: 20px;
+    color: var(--color-text);
+    line-height: 1.5;
+}
+
+.contact-item a {
+    color: var(--color-text);
+    text-decoration: none;
+}
+
+.navigation a[aria-current="page"] {
+    color: var(--color-primary);
+}
+
+.contact-form h2 {
+    font-family: var(--font-body);
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--color-primary);
+    margin-bottom: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    font-family: var(--font-body);
+    font-size: 18px;
+    color: #dddddd;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    background-color: #454c54;
+    color: #ffffff;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    font-family: var(--font-body);
+    font-size: 18px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: 2px solid var(--color-primary);
+}
+
+.contact-form textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #bfc5cc;
+}
+
+.contact-form {
+    min-width: 0;
+}
+.contact-form .contact-button {
+    display: block;
+    width: 100%;
+    min-height: 44px;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background-color: var(--color-secondary);
+    color: #111111;
+    font-family: var(--font-body);
+    font-size: 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.contact-form .contact-button:hover {
+    background-color: var(--color-primary);
+}

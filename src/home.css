@@ -337,3 +337,7 @@ main {
     margin-top: auto;
     flex-shrink: 0;
 }
+
+.navigation a[aria-current="page"] {
+    color: var(--color-primary);
+}
