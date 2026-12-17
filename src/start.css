@@ -1,0 +1,67 @@
+@font-face {
+    font-family: "Press Start 2P";
+    src: url("./fonts/PressStart2P-Regular.ttf") format("truetype");
+    font-display: swap;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #12092e;
+    color: #ffffff;
+    font-family: "Press Start 2P", monospace;
+}
+
+
+.start-screen {
+    min-height: 100vh;
+    background-image: url("./assets/Pixel Arcade Hero Screen.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.start-button {
+    position: absolute;
+    left: 50%;
+    top: 90%;
+    transform: translate(-50%, -50%);
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px 45px;
+    background-color: #12092e;
+    color: #ffffff;
+    border: 5px solid #7928e8;
+    border-radius: 50px;
+
+    font-family: "Press Start 2P", monospace;
+    font-size: 18px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    width: max-content;
+    min-width: 320px;
+    white-space: nowrap;
+}
+
+.start-button:hover {
+    background-color: #7928e8;
+}
+
+.start-button:focus-visible {
+    outline: 3px solid #19D9E8;
+    outline-offset: 5px;
+}

@@ -62,12 +62,14 @@ setupCounter(document.querySelector('#counter'))
 const menuButton = document.querySelector(".menu-toggle");
 const navigation = document.querySelector(".navigation");
 
-menuButton.addEventListener("click", () => {
-  const isOpen = navigation.classList.toggle("open");
+if (menuButton && navigation) {
+  menuButton.addEventListener("click", () => {
+    const isOpen = navigation.classList.toggle("open");
 
-  menuButton.setAttribute("aria-expanded", isOpen);
-  menuButton.setAttribute(
-    "aria-label",
-    isOpen ? "Sulge menüü" : "Ava menüü"
-  );
-});
+    menuButton.setAttribute("aria-expanded", isOpen);
+    menuButton.setAttribute(
+      "aria-label",
+      isOpen ? "Sulge menüü" : "Ava menüü"
+    );
+  });
+}
