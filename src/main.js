@@ -1,5 +1,4 @@
-import './style.css'
-import heroImg from './assets/hero.png'
+import heroImg from './assets/hero.webp'
 import javascriptLogo from './assets/javascript.svg'
 import viteLogo from './assets/vite.svg'
 import { setupCounter } from './counter.js'
@@ -58,3 +57,17 @@ document.querySelector('#app').innerHTML = `
 `
 
 setupCounter(document.querySelector('#counter'))
+
+
+const menuButton = document.querySelector(".menu-toggle");
+const navigation = document.querySelector(".navigation");
+
+menuButton.addEventListener("click", () => {
+  const isOpen = navigation.classList.toggle("open");
+
+  menuButton.setAttribute("aria-expanded", isOpen);
+  menuButton.setAttribute(
+    "aria-label",
+    isOpen ? "Sulge menüü" : "Ava menüü"
+  );
+});

@@ -1,13 +1,117 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>retro_manguarkaad</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<html lang="et">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pixel Arcade – tule avasta pikslimaailma ja mänguelamusi!">
+  <title>Pixel Arcade</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body>
+  <header class="header">
+    <a href="index.html" class="logo" aria-label="Pixel Arcade avaleht">
+      <img src="src/assets/final logo.png"></a>
+
+    <nav class="navigation" aria-label="Peamenüü">
+      <a href="games.html">MÄNGUD</a>
+      <a href="detail.html">DETAILILEHT</a>
+      <a href="tickets.html">PILETID</a>
+      <a href="contact.html">KONTAKT</a>
+    </nav>
+
+    <button class="menu-toggle" aria-label="Ava menüü" aria-expanded="false">
+      ☰
+    </button>
+  </header>
+
+  <main>
+<section class="hero">
+  <div class="hero-content">
+
+    <p class="eyebrow">RETRO MÄNGUD. UUSAD ELAMUSED.</p>
+
+    <h1>
+      PLAY. HAVE FUN.<br>
+      <span class="highlight">REPEAT.</span>
+    </h1>
+
+    <p>Klassikalised mängud ja uued elamused</p>
+
+    <a href="games.html" class="main-button">VAATA MÄNGE</a>
+
+    <section class="mission">
+      <h2>MEIE MISSIOON</h2>
+      <p>Pixel Arcade ühendab retrohõngu, sõbrad ja lõbusa mänguelamuse.</p>
+    </section>
+
+    <section class="events">
+      <h2>TULEVASED SÜNDMUSED</h2>
+      <p>REEDE 18:00 — RETRO MÄNGUÕHTU</p>
+      <p>LAUPÄEV 15:00 — PAC-MAN TURNIIR</p>
+    </section>
+
+  </div>
+
+  <div class="hero-image">
+    <img src="src/assets/hero.webp"
+         alt="Pixel Arcade mängusaal"
+         fetchpriority="high"
+         width="800"
+         height="600">
+  </div>
+</section>
+</div>
+
+<div class="hero-image">
+    </section>
+
+    <section class="latest-games">
+  <h2>UUSIMAD MÄNGUD</h2>
+
+  <div class="games-grid">
+
+    <article class="game-card">
+      <a href="detail.html">
+        <img src="src/assets/pac-man.webp"
+             alt="Pac-Man"
+             loading="lazy">
+        <h3>PAC-MAN</h3>
+        <p>Kogu punkte ja väldi kummitusi.</p>
+      </a>
+    </article>
+
+    <!-- Siia lisa Space Invadersi mängukaart -->
+      <article class="game-card">
+  <a href="detail.html">
+    <img src="src/assets/Space invaders.webp"
+         alt="Space Invaders"
+         loading="lazy">
+    <h3>SPACE INVADERS</h3>
+    <p>Kaitse maailma tulnukate eest.</p>
+  </a>
+</article>
+    <!-- Siia lisa Pixel Racingu mängukaart -->
+    <article class="game-card">
+  <a href="detail.html">
+    <img src="src/assets/Pixel racing.webp"
+         alt="Pixel raceing"
+         loading="lazy">
+    <h3>PIXEL RACEING</h3>
+    <p>Pane oma kiirus proovile.</p>
+  </a>
+</article>
+  </div>
+</section>
+  </main>
+
+  <footer class="footer">
+    <p>PIXEL ARCADE © 2026</p>
+    <p>INSTAGRAM KONTAKT TINGIMUSED</p>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
 </html>
