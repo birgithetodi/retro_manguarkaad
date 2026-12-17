@@ -1,0 +1,233 @@
+.booking-form h2 {
+    font-family: var(--font-body);
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--color-secondary);
+    margin-bottom: 10px;
+}
+
+.booking-summary h2 {
+    font-family: var(--font-body);
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--color-primary);
+    margin-bottom: 20px;
+}
+
+.booking-form input[type="date"] {
+    width: 100%;
+    padding: 12px 15px;
+    background-color: #454c54;
+    color: #ffffff;
+    font-family: var(--font-body);
+    font-size: 18px;
+    border: none;
+    border-radius: 6px;
+    color-scheme: dark;
+}
+
+.time-options {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.time-options button {
+    background-color: #454c54;
+    color: #ffffff;
+    font-family: var(--font-body);
+    font-size: 18px;
+    padding: 12px;
+    border: 2px solid transparent;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.time-options,
+.player-options {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.navigation a[aria-current="page"] {
+    color: var(--color-primary);
+}
+
+.booking-form input[type="date"] {
+    margin-bottom: 20px;
+}
+
+.tickets-page {
+    padding: 40px 30px 60px;
+}
+
+.tickets-page h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(20px, 2.5vw, 36px);
+    font-weight: 400;
+    color: var(--color-primary);
+    margin-bottom: 12px;
+}
+
+.tickets-page > p {
+    font-family: var(--font-body);
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.booking-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    align-items: start;
+}
+
+.booking-form,
+.booking-summary {
+    background-color: #343a40;
+    padding: 24px;
+    border-radius: 8px;
+    min-width: 0;
+}
+
+.booking-form {
+    min-height: 450px;
+}
+
+@media (max-width: 768px) {
+    .booking-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.player-options {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.player-options button {
+    background-color: #454c54;
+    color: #ffffff;
+    font-family: var(--font-body);
+    font-size: 18px;
+    padding: 12px 8px;
+    border: 2px solid transparent;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.player-options button.active,
+.player-options button:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+.booking-form {
+    padding: 20px;
+    min-height: 480px;
+}
+
+.booking-form h2 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.booking-form input[type="date"] {
+    padding: 10px 12px;
+    margin-bottom: 15px;
+}
+
+.time-options,
+.player-options {
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.time-options button,
+.player-options button {
+    padding: 10px 8px;
+    font-size: 16px;
+}
+
+.ticket-options {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.ticket-options button {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 10px 15px;
+    background-color: #454c54;
+    color: white;
+    font-family: var(--font-body);
+    font-size: 18px;
+    border: 2px solid transparent;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.ticket-price {
+    color: var(--color-primary);
+}
+
+.ticket-options button.active,
+.ticket-options button:hover {
+    border-color: var(--color-primary);
+}
+
+.time-options button.active,
+.player-options button.active,
+.ticket-options button.active {
+    border: 2px solid var(--color-primary);
+    color: var(--color-primary);
+    background-color: #454c54;
+}
+
+.booking-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: var(--font-body);
+    font-size: 18px;
+    color: #dddddd;
+}
+
+.booking-table th,
+.booking-table td {
+    padding: 12px 0;
+    border-bottom: 1px solid #666666;
+    font-weight: 400;
+}
+
+.booking-table th {
+    text-align: left;
+}
+
+.booking-table td {
+    text-align: right;
+}
+
+.confirm-button {
+    width: 100%;
+    min-height: 44px;
+    margin-top: 30px;
+    background-color: var(--color-secondary);
+    color: #111111;
+    font-family: var(--font-body);
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.confirm-button:hover {
+    background-color: var(--color-primary);
+}

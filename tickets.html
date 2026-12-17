@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="et">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Broneeri oma mänguaeg Pixel Arcade'is.">
+    <title>Pixel Arcade | Piletid ja broneerimine</title>
+
+    <link rel="stylesheet" href="/src/home.css">
+    <link rel="stylesheet" href="/src/tickets.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="home.html" class="logo" aria-label="Pixel Arcade avaleht">
+            <img src="src/assets/final logo.png" alt="Pixel Arcade">
+        </a>
+
+        <nav class="navigation" aria-label="Peamenüü">
+            <a href="games.html">MÄNGUD</a>
+            <a href="detail.html">DETAILILEHT</a>
+            <a href="contact.html">KONTAKT</a>
+            <a href="tickets.html" aria-current="page">PILETID</a>
+        </nav>
+
+        <button type="button" class="menu-toggle" aria-label="Ava menüü" aria-expanded="false">
+            ☰
+        </button>
+    </header>
+
+    <main class="tickets-page">
+
+        <h1>BRONEERI OMA MÄNGUAEG</h1>
+        <p>Vali sobiv aeg ja naudi mänguelamust!</p>
+
+        <div class="booking-grid">
+
+            <section class="booking-form">
+
+                <h2>KUUPÄEV</h2>
+
+                <input type="date" id="booking-date" aria-label="Broneeringu kuupäev" required>
+
+                <h2>KELLAAEG</h2>
+
+                <div class="time-options">
+                    <button type="button" class="active">12:00</button>
+                    <button type="button">14:00</button>
+                    <button type="button">16:00</button>
+                    <button type="button">18:00</button>
+                </div>
+                <h2>MÄNGIJATE ARV</h2>
+
+                <div class="player-options">
+                    <button type="button" class="active" data-players="1">1 mängija</button>
+                    <button type="button" data-players="2">2 mängijat</button>
+                    <button type="button" data-players="3">3 mängijat</button>
+                    <button type="button" data-players="4">4 mängijat</button>
+                </div>
+                <h2>PILETI VALIK</h2>
+
+                <div class="ticket-options">
+                    <button type="button" data-price="10">
+                        <span>1 tunni pilet</span>
+                        <span class="ticket-price">10 €</span>
+                    </button>
+
+                    <button type="button" data-price="18">
+                        <span>2 tunni pilet</span>
+                        <span class="ticket-price">18 €</span>
+                    </button>
+                </div>
+
+            </section>
+
+            <section class="booking-summary">
+                <h2>SINU BRONEERING</h2>
+
+                <table class="booking-table">
+                    <tbody>
+                        <tr>
+                            <th scope="row">Kuupäev</th>
+                            <td id="summary-date">Valimata</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Kellaaeg</th>
+                            <td id="summary-time">Valimata</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Mängijad</th>
+                            <td id="summary-players">Valimata</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Pilet</th>
+                            <td id="summary-ticket">Valimata</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <button type="button" class="confirm-button">
+                    KINNITA BRONEERING
+                </button>
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p>PIXEL ARCADE © 2026</p>
+
+        <nav class="footer-links" aria-label="Jaluse menüü">
+            <a href="contact.html">INSTAGRAM KONTAKT TINGIMUSED</a>
+        </nav>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+
+</body>
+
+</html>

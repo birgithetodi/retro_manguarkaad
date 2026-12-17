@@ -44,3 +44,46 @@ filterButtons.forEach(button => {
         });
     });
 });
+
+const bookingGroups = document.querySelectorAll(
+    ".time-options, .player-options, .ticket-options"
+);
+
+bookingGroups.forEach(group => {
+    const buttons = group.querySelectorAll("button");
+
+    buttons.forEach(button => {
+        button.addEventListener("click", () => {
+
+            buttons.forEach(btn => {
+                btn.classList.remove("active");
+                btn.setAttribute("aria-pressed", "false");
+            });
+
+            button.classList.add("active");
+            button.setAttribute("aria-pressed", "true");
+            if (group.classList.contains("time-options")) {
+                document.querySelector("#summary-time").textContent =
+                    button.textContent.trim();
+            }
+            const bookingDate = document.querySelector("#booking-date");
+            const summaryDate = document.querySelector("#summary-date");
+
+            if (bookingDate && summaryDate) {
+                bookingDate.addEventListener("change", () => {
+                    summaryDate.textContent = bookingDate.value
+                        ? bookingDate.value.split("-").reverse().join(".")
+                        : "Valimata";
+                });
+            }
+            if (group.classList.contains("ticket-options")) {
+                document.querySelector("#summary-ticket").textContent =
+                    button.textContent.trim();
+            }
+            if (group.classList.contains("player-options")) {
+                document.querySelector("#summary-players").textContent =
+                    button.textContent.trim();
+            }
+        });
+    });
+});
