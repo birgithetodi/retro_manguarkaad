@@ -1,0 +1,143 @@
+.detail-page {
+    padding: 30px 20px 60px;
+}
+
+.detail-page h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(24px, 3vw, 42px);
+    font-weight: 400;
+    color: var(--color-primary);
+    margin-bottom: 20px;
+}
+
+.detail-page h2 {
+    font-family: var(--font-heading);
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--color-primary);
+    margin-bottom: 15px;
+}
+
+.detail-page p {
+    font-family: var(--font-body);
+    font-size: 18px;
+    line-height: 1.5;
+    color: var(--color-text);
+}
+
+.navigation a[aria-current="page"] {
+    color: var(--color-primary);
+}
+
+.detail-eyebrow {
+    color: var(--color-primary);
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.detail-page h1 {
+    color: var(--color-secondary);
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 57fr) minmax(0, 37fr);
+    gap: 5%;
+    align-items: start;
+}
+
+.detail-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.detail-info h2 {
+    color: var(--color-text);
+    font-family: var(--font-heading);
+    font-size: clamp(14px, 1.15vw, 22px);
+    font-weight: 400;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.detail-page .detail-eyebrow {
+    color: var(--color-primary);
+    font-family: var(--font-body);
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.game-data {
+    margin-top: 30px;
+}
+
+.game-data h3 {
+    font-family: var(--font-body);
+    font-size: 28px;
+    font-weight: 400;
+    color: var(--color-primary);
+    margin-bottom: 8px;
+}
+
+.game-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: var(--font-body);
+    font-size: 18px;
+    color: #dddddd;
+}
+
+.game-table th,
+.game-table td {
+    padding: 10px 0;
+    border-bottom: 1px solid #555555;
+    font-weight: 400;
+}
+
+.game-table th {
+    text-align: left;
+}
+
+.game-table td {
+    text-align: right;
+}
+.detail-page .detail-info h2 {
+    color: #ffffff;
+}
+
+.detail-info .game-description {
+    max-width: 280px;
+    font-size: 18px;
+    line-height: 1.4;
+    margin-bottom: 25px;
+}
+.booking-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 280px;
+    max-width: 100%;
+    min-height: 48px;
+    margin-top: 40px;
+    padding: 12px 20px;
+
+    background-color: var(--color-secondary);
+    color: #111111;
+    font-family: var(--font-body);
+    font-size: 18px;
+    text-decoration: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.booking-button:hover {
+    background-color: var(--color-primary);
+}
+
+.booking-button:focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 4px;
+}
