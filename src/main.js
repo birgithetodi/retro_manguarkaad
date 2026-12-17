@@ -66,6 +66,8 @@ bookingGroups.forEach(group => {
                 document.querySelector("#summary-time").textContent =
                     button.textContent.trim();
             }
+            // BRONEERINGU KUUPÄEVA UUENDAMINE
+
             const bookingDate = document.querySelector("#booking-date");
             const summaryDate = document.querySelector("#summary-date");
 
