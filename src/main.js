@@ -89,3 +89,25 @@ bookingGroups.forEach(group => {
         });
     });
 });
+
+// BRONEERINGU KINNITAMINE
+
+const confirmButton = document.querySelector(".confirm-button");
+
+if (confirmButton) {
+    confirmButton.addEventListener("click", () => {
+        alert("Nupp töötab!");
+    });
+}
+
+// KONTAKTIVORM
+
+const contactForm = document.querySelector(".contact-form");
+
+if (contactForm) {
+    contactForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+
+        // Siia tuleb kinnitusteade
+    });
+}
